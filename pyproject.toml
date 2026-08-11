@@ -17,6 +17,11 @@ dependencies = [
   "typer>=0.15,<1",
 ]
 
+[project.urls]
+Homepage = "https://github.com/nami10/opencode-profile-manager"
+Repository = "https://github.com/nami10/opencode-profile-manager"
+Issues = "https://github.com/nami10/opencode-profile-manager/issues"
+
 
 [project.scripts]
 opm = "opm.cli:app"

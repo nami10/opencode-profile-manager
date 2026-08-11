@@ -32,7 +32,7 @@ uv tool upgrade opencode-profile-manager
 ### pipx
 
 ```console
-pipx install git+https://github.com/YOUR_GITHUB_USERNAME/opencode-profile-manager.git
+pipx install git+https://github.com/nami10/opencode-profile-manager.git
 ```
 
 The package installs the `opm` executable. No repository checkout is required.
